@@ -1,6 +1,6 @@
 /**
  * @file
- * Material Symbols Outlined (Variable Font) alojada en local.
+ * Self-hosted Material Symbols Outlined (variable font).
  */
 
 @font-face {
@@ -24,5 +24,8 @@
   word-wrap: normal;
   direction: ltr;
   -webkit-font-feature-settings: 'liga';
+  font-feature-settings: 'liga';
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
