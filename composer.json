@@ -1,6 +1,6 @@
 {
   "name": "javierms/native_material",
-  "description": "Google Material Symbols Outlined and Material Icons fonts hosted 100% locally with zero-FOUT optimization and native HTML head preloading.",
+  "description": "Google Material Symbols Outlined and Material Icons fonts hosted 100% locally.",
   "type": "drupal-module",
   "license": "GPL-2.0-or-later",
   "authors": [
@@ -11,6 +11,6 @@
   ],
   "keywords": ["drupal", "material symbols", "material icons", "fonts", "local", "privacy", "gdpr"],
   "require": {
-    "drupal/core": "^10 || ^11 || ^12"
+    "drupal/core": "^11 || ^12"
   }
 }
