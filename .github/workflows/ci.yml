@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '0 6 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - core: '^11'
+            php: '8.4'
+            experimental: false
+          - core: '^12@beta'
+            php: '8.5'
+            # 12.0.0-beta2 kernel tests fail inside core; make required once fixed.
+            experimental: true
+    continue-on-error: ${{ matrix.experimental }}
+    name: Drupal ${{ matrix.core }} / PHP ${{ matrix.php }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: gd, pdo_sqlite
+      - run: scripts/test.sh '${{ matrix.core }}' "$RUNNER_TEMP/site"
