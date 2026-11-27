@@ -1,6 +1,6 @@
 name: 'Native Material'
 type: module
-description: 'Provides locally hosted fonts and styles for Google Material Icons and Material Symbols with zero FOUT and native preload.'
+description: 'Provides locally hosted fonts and styles for Google Material Icons and Material Symbols.'
 package: DropSense
-core_version_requirement: ^10 || ^11 || ^12
-version: 1.0.0
+core_version_requirement: ^11 || ^12
+version: 2.0.0
